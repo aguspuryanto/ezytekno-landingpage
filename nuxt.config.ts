@@ -7,6 +7,7 @@ export default defineNuxtConfig({
   vite: {
     plugins: [tailwindcss()]
   },
+  modules: ['@vercel/analytics'],
   app: {
     head: {
       htmlAttrs: { lang: 'id' },
